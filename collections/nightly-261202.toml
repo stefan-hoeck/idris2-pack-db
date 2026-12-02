@@ -308,14 +308,14 @@ packagePath = false
 [db.cyby-css]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-cyby-draw"
-commit      = "496dc442d1c06c64e07ace894e26f92f4a1dee65"
+commit      = "54157e9b09a08e87698a508e47ee88a6f845cb5e"
 ipkg        = "cyby-css/cyby-css.ipkg"
 packagePath = false
 
 [db.cyby-draw]
 type        = "github"
 url         = "https://github.com/stefan-hoeck/idris2-cyby-draw"
-commit      = "496dc442d1c06c64e07ace894e26f92f4a1dee65"
+commit      = "54157e9b09a08e87698a508e47ee88a6f845cb5e"
 ipkg        = "cyby-draw.ipkg"
 packagePath = false
 
@@ -1437,7 +1437,7 @@ packagePath = false
 [db.specialise-data]
 type        = "github"
 url         = "https://github.com/DepTyCheck/idris2-specialise-data"
-commit      = "90b12dc128f50b1a8066ddfaea16fba53375b020"
+commit      = "64d78785bf8cb5cbc6d900a3269dfd453f926397"
 ipkg        = "specialise-data.ipkg"
 packagePath = false
 test        = "tests/tests.ipkg"
