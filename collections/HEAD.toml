@@ -1562,3 +1562,9 @@ type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-zlib"
 commit = "main"
 ipkg   = "zlib.ipkg"
+
+[db.simd]
+type   = "github"
+url    = "https://github.com/Matthew-Mosior/idris2-simd"
+commit = "main"
+ipkg   = "simd.ipkg"
