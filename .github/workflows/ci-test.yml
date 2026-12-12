@@ -58,6 +58,8 @@ jobs:
           apt-get install --yes libcrypt-dev
           # binutils-gold
           apt-get install --yes binutils-gold
+          # simd
+          apt-get install --yes libsimde-dev
 #      - name: Use latest pack commit
 #        run: pack update
       - name: Install pack-admin
