@@ -1,0 +1,65 @@
+<!DOCTYPE html><html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Data.LSMRRBVector.History.Identity</title>
+  <link rel="stylesheet" type="text/css" id="preferredStyle" href="../default.css">
+  <script>
+    /* Updates the stylesheet to use the preferred one.
+       Note that we set the link to root ++ sourceLoc because the config
+       is shared across the whole website, so the root may differ from
+       page to page.
+    */
+    function setStyleSource (sourceLoc) {
+      document.getElementById("preferredStyle").href = "../" + sourceLoc + ".css";
+      document.getElementById("selectPreferredStyle").value = sourceLoc;
+    }
+    /* Initialises the preferred style sheet:
+       1. if there is a stored value then use that
+          otherwise select the default
+       2. set both the css link href & the drop down menu selected option
+    */
+    function initStyleSource () {
+      var preferredStyle = localStorage.getItem("stylefile");
+      if (preferredStyle !== null) {
+        setStyleSource(preferredStyle);
+      } else {
+        setStyleSource("default");
+      };
+    }
+    function saveStyleSource (preferredStyle) {
+      localStorage.stylefile = preferredStyle;
+    }
+    </script>
+</head>
+
+<body class="namespace">
+<header>
+  <strong>Idris2Doc</strong> : Data.LSMRRBVector.History.Identity
+  <nav><a href="../index.html">Index</a>
+
+  <select id="selectPreferredStyle">
+    <option value="default">Default</option>
+<option value="alternative">Alternative</option>
+<option value="blackandwhite">Black & White</option>
+
+  </select>
+  </nav>
+
+  <script>
+  /* We start by initialising the style source */
+  initStyleSource();
+
+  /* This listens for changes on the drop down menu and updates the
+     css used for the current page when a selection is made.
+  */
+  document.getElementById("selectPreferredStyle").addEventListener("change", function(){
+    var selected = this.options[this.selectedIndex].value; /* the option chosen */
+    setStyleSource (selected);
+    saveStyleSource (selected);
+  });
+</script>
+
+</header>
+<div class="container"><div id="module-header"><h1>Data.LSMRRBVector.History.Identity</h1><span style="float:right">(<a href="Data.LSMRRBVector.History.Identity.src.html">source</a>)</span><pre>Pure identity allocation and positional replay
+</pre></div><h2>Reexports</h2><code><span class="keyword">import</span>&ensp;<span class="keyword">public</span>&ensp;Data.LSMRRBVector.History.Types</code><h2>Definitions</h2><dl class="decls"><dt data-src-mod="Data.LSMRRBVector.History.Identity" data-src-start="13:1" id="Data.LSMRRBVector.History.Identity.emptyIdentitySnapshot"><code><a class="type" href="Data.LSMRRBVector.History.Identity.html#Data.LSMRRBVector.History.Identity.emptyIdentitySnapshot"><span class="name function">emptyIdentitySnapshot</span></a>&ensp;:&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a></code></dt><dd><pre>  Empty identity projection at generation zero.<br>  </pre><br>  <b>Totality</b>:&ensp;<span class="keyword">total</span><br>  <b>Visibility</b>:&ensp;<span class="keyword">export</span></dd><dt data-src-mod="Data.LSMRRBVector.History.Identity" data-src-start="19:1" id="Data.LSMRRBVector.History.Identity.allocateElementId"><code><a class="type" href="Data.LSMRRBVector.History.Identity.html#Data.LSMRRBVector.History.Identity.allocateElementId"><span class="name function">allocateElementId</span></a>&ensp;:&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a>&ensp;<span class="keyword">-&gt;</span>&ensp;(<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.ElementId"><span class="name function">ElementId</span></a>,&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a>)</code></dt><dd><pre>  Allocates one fresh identity without modifying positional order.<br>  </pre><br>  <b>Totality</b>:&ensp;<span class="keyword">total</span><br>  <b>Visibility</b>:&ensp;<span class="keyword">export</span></dd><dt data-src-mod="Data.LSMRRBVector.History.Identity" data-src-start="26:1" id="Data.LSMRRBVector.History.Identity.identityAt"><code><a class="type" href="Data.LSMRRBVector.History.Identity.html#Data.LSMRRBVector.History.Identity.identityAt"><span class="name function">identityAt</span></a>&ensp;:&ensp;<span class="type resolved" title="Prelude.Types.Nat"><span class="name type">Nat</span></span>&ensp;<span class="keyword">-&gt;</span>&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a>&ensp;<span class="keyword">-&gt;</span>&ensp;<span class="type resolved" title="Prelude.Types.Maybe"><span class="name type">Maybe</span></span>&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.ElementId"><span class="name function">ElementId</span></a></code></dt><dd><pre>  Returns the identity at a valid logical position.<br>  </pre><br>  <b>Totality</b>:&ensp;<span class="keyword">total</span><br>  <b>Visibility</b>:&ensp;<span class="keyword">export</span></dd><dt data-src-mod="Data.LSMRRBVector.History.Identity" data-src-start="34:1" id="Data.LSMRRBVector.History.Identity.resolveOperation"><code><a class="type" href="Data.LSMRRBVector.History.Identity.html#Data.LSMRRBVector.History.Identity.resolveOperation"><span class="name function">resolveOperation</span></a>&ensp;:&ensp;<a class="type" href="Data.LSMRRBVector.Types.html#Data.LSMRRBVector.Types.Operation"><span class="name type">Operation</span></a>&ensp;<span class="boundvar">a</span>&ensp;<span class="keyword">-&gt;</span>&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a>&ensp;<span class="keyword">-&gt;</span>&ensp;<span class="type resolved" title="Prelude.Types.Maybe"><span class="name type">Maybe</span></span>&ensp;(<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.ResolvedOperation"><span class="name type">ResolvedOperation</span></a>&ensp;<span class="boundvar">a</span>,&ensp;<a class="type" href="Data.LSMRRBVector.History.Types.html#Data.LSMRRBVector.History.Types.IdentitySnapshotState"><span class="name type">IdentitySnapshotState</span></a>)</code></dt><dd><pre>  Resolves one operation using the core RRB insertion implementation.<br>  An insertion that leaves length unchanged is treated as ineffective.<br>  Invalid delete and update positions are treated as ineffective.<br>  </pre><br>  <b>Totality</b>:&ensp;<span class="keyword">total</span><br>  <b>Visibility</b>:&ensp;<span class="keyword">export</span></dd></dl></div><footer>Produced by Idris 2 version 0.8.0-0f3cee3f0</footer></body></html>
