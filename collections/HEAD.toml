@@ -1562,3 +1562,55 @@ type   = "github"
 url    = "https://github.com/Matthew-Mosior/idris2-zlib"
 commit = "main"
 ipkg   = "zlib.ipkg"
+
+[db.idris-args]
+type   = "github"
+url    = "https://github.com/willclarktech/idris-ml"
+commit = "main"
+ipkg   = "packages/idris-args/idris-args.ipkg"
+
+[db.idris-gym]
+type   = "github"
+url    = "https://github.com/willclarktech/idris-ml"
+commit = "main"
+ipkg   = "packages/idris-gym/idris-gym.ipkg"
+
+[db.idris-ml]
+type        = "github"
+url         = "https://github.com/willclarktech/idris-ml"
+commit      = "main"
+ipkg        = "packages/idris-ml/idris-ml.ipkg"
+packagePath = true
+
+[db.idris-ml-mlx]
+type        = "github"
+url         = "https://github.com/willclarktech/idris-ml"
+commit      = "main"
+ipkg        = "packages/idris-ml-mlx/idris-ml-mlx.ipkg"
+packagePath = true
+
+[db.idris-ml-tape]
+type        = "github"
+url         = "https://github.com/willclarktech/idris-ml"
+commit      = "main"
+ipkg        = "packages/idris-ml-tape/idris-ml-tape.ipkg"
+packagePath = true
+
+[db.idris-ml-torch]
+type        = "github"
+url         = "https://github.com/willclarktech/idris-ml"
+commit      = "main"
+ipkg        = "packages/idris-ml-torch/idris-ml-torch.ipkg"
+packagePath = true
+
+[db.idris-random]
+type   = "github"
+url    = "https://github.com/willclarktech/idris-ml"
+commit = "main"
+ipkg   = "packages/idris-random/idris-random.ipkg"
+
+[db.idris-transformers]
+type   = "github"
+url    = "https://github.com/willclarktech/idris-ml"
+commit = "main"
+ipkg   = "packages/idris-transformers/idris-transformers.ipkg"
