@@ -1569,6 +1569,12 @@ url    = "https://github.com/willclarktech/idris-ml"
 commit = "main"
 ipkg   = "packages/idris-args/idris-args.ipkg"
 
+[db.idris-fmt]
+type   = "github"
+url    = "https://github.com/willclarktech/idris-ml"
+commit = "main"
+ipkg   = "packages/idris-fmt/idris-fmt.ipkg"
+
 [db.idris-gym]
 type   = "github"
 url    = "https://github.com/willclarktech/idris-ml"
